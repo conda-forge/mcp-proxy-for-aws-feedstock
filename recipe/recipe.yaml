@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.0.1"
 
 package:
   name: mcp-proxy-for-aws
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mcp-proxy-for-aws/mcp_proxy_for_aws-${{ version }}.tar.gz
-  sha256: dbbeaf1beb4816133d8da463e1f6e6b6417f715072a69b6cf1c976166f95b37f
+  sha256: d54640ac98dfa3798569232e90a6f9798a1c6f61977b2636b925e9c1e369c721
 
 build:
   number: 0
